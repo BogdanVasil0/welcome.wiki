@@ -1,0 +1,3 @@
+Welcome to the welcome wiki!
+İf you want to shine like the sun, first burn like the sun..
+............................................................
